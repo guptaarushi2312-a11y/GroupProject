@@ -1,0 +1,31 @@
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;   /* IMPORTANT */
+  width: 100%;
+  background-color: #2e7d32;
+  padding: 15px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+ul {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+li:hover {
+  color: #c8e6c9;
+  transform: scale(1.1);
+}

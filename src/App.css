@@ -1,0 +1,40 @@
+/* Remove default spacing */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Main container */
+.container {
+  text-align: center;
+  margin-top: 120px; /* space for navbar */
+}
+
+/* Button */
+.main-btn {
+  padding: 12px 24px;
+  font-size: 18px;
+  background-color: green;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.main-btn:hover {
+  background-color: darkgreen;
+}
+
+/* Form box */
+.form-box {
+  margin-top: 40px;
+}
+
+input, select {
+  padding: 10px;
+  margin: 10px;
+  width: 250px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
